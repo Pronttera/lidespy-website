@@ -35,14 +35,8 @@ const REGIONS = [
   { name: "Middle East & Africa", detail: "GCC and emerging markets" },
 ];
 
-/** The three founders, photographed for the site. */
+/** The two founders, photographed for the site. */
 const TEAM = [
-  {
-    name: "Umer Karim",
-    role: "Co-Founder, Strategic Partnerships",
-    img: "/team/umer-karim.jpg",
-    linkedin: "https://www.linkedin.com/in/umer-karim-b0b278202/",
-  },
   {
     name: "Wajid Desai",
     role: "Co-Founder, Operations",
@@ -246,7 +240,7 @@ export default function AboutPage() {
             </h2>
           </div>
           <p className="m-0 text-[clamp(15px,1.15vw,17px)] leading-[1.65] text-muted text-pretty">
-            Lidespy is led by its three founders, working alongside a team of
+            Lidespy is led by its two founders, working alongside a team of
             demand generation specialists, data researchers, campaign managers
             and content strategists with experience across technology, SaaS,
             cybersecurity and enterprise markets.

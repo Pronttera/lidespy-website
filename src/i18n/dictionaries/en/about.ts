@@ -66,17 +66,11 @@ export const ABOUT = {
     eyebrow: "Team & expertise",
     title: "Founder-led, and close to every campaign.",
     intro:
-      "Lidespy is led by its three founders, working alongside a team of demand generation specialists, data researchers, campaign managers and content strategists with experience across technology, SaaS, cybersecurity and enterprise markets.",
+      "Lidespy is led by its two founders, working alongside a team of demand generation specialists, data researchers, campaign managers and content strategists with experience across technology, SaaS, cybersecurity and enterprise markets.",
     workWithUs: "Work with us",
     joinTheTeam: "Join the team",
-    /** The three founders, photographed for the site. */
+    /** The two founders, photographed for the site. */
     members: [
-      {
-        name: "Umer Karim",
-        role: "Co-Founder, Strategic Partnerships",
-        img: "/team/umer-karim.jpg",
-        linkedin: "https://www.linkedin.com/in/umer-karim-b0b278202/",
-      },
       {
         name: "Wajid Desai",
         role: "Co-Founder, Operations",
